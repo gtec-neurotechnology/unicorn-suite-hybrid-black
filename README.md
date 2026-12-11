@@ -60,4 +60,4 @@ FAQ:
 [Unicorn FAQs](https://www.unicorn-bi.com/faq/)
 
 Issues:
-[Unicorn Suite Issues](https://github.com/unicorn-bi/Unicorn-Suite-1.18/issues)
+[Unicorn Suite Issues](https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/issues)

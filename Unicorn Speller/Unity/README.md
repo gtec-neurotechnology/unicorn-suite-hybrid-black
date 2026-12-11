@@ -7,18 +7,18 @@ Prerequisites:
 -- Microsoft .NET framework 4.7.1
 - Unity 2019.1.0f2
 
-[step1]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step1.PNG "Step 1"
-[step2]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step2.PNG "Step 2"
-[step3]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step3.PNG "Step 3"
-[step4]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step4.png "Step 4"
-[step5]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step5.png "Step 5"
-[step6]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step6.png "Step 6"
-[step7]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step7.png "Step 7"
-[step8]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step8.PNG "Step 8"
-[step9]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step9.png "Step 9"
-[step10]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step10.PNG "Step 10"
-[step11]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step11.PNG "Step 11"
-[step12]: https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/blob/master/Unicorn%20Speller/Unity/Images/step12.PNG "Step 12"
+[step1]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step1.PNG "Step 1"
+[step2]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step2.PNG "Step 2"
+[step3]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step3.PNG "Step 3"
+[step4]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step4.png "Step 4"
+[step5]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step5.png "Step 5"
+[step6]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step6.png "Step 6"
+[step7]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step7.png "Step 7"
+[step8]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step8.PNG "Step 8"
+[step9]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step9.png "Step 9"
+[step10]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step10.PNG "Step 10"
+[step11]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step11.PNG "Step 11"
+[step12]: https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/blob/master/Unicorn%20Speller/Unity/Images/step12.PNG "Step 12"
 
 1. Ensure that all prerequisites are installed on your computer. <br>
 2. Create a new Unity project. <br>

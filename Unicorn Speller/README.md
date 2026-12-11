@@ -1,3 +1,3 @@
 # Unicorn Speller Examples
 
-[Unicorn Speller Unity Interface](https://github.com/unicorn-bi/Unicorn-Suite-Hybrid-Black/tree/master/Unicorn%20Speller/Unity)<br>
+[Unicorn Speller Unity Interface](https://github.com/gtec-neurotechnology/unicorn-suite-hybrid-black/tree/master/Unicorn%20Speller/Unity)<br>
